@@ -199,12 +199,6 @@ const scenes = {
         nextScene: "garage"
       },
 {
-        text: "Do some chores (-5 energy, -10 pressure)",
-        action: function () {
-          updateEnergy(-5);
-          updatePressure(-10);
-        },
-        nextScene: "garage"
       },
 
     ]
@@ -221,7 +215,7 @@ const scenes = {
           updateEnergy(-5);
           updatePressure(-2);
         },
-        nextScene: "garage"
+        nextScene: "Task"
       },
        {
         text: "Do some stretches (-5 energy -5 pressure)",
@@ -229,7 +223,7 @@ const scenes = {
           updateEnergy(-5);
           updatePressure(-5);
         },
-        nextScene: "garage"
+        nextScene: "Task"
       },
       
       {
@@ -238,9 +232,74 @@ const scenes = {
           updateEnergy(-10);
           updatePressure(-5);
         },
-        nextScene: "garage"
+        nextScene: "Task"
       },
 
+    ]
+  },
+  Task: {
+    title: "Task",
+    image: "Task.png",
+    text: "You are in the task area where you can complete various tasks.",
+    choices: [
+      {
+        text: "Complete Homework (-5 energy, -5 pressure)",
+        action: function () {
+          updateEnergy(-5);
+          updatePressure(-5);
+        },
+        nextScene: "Ending"
+      },
+        {
+        text: "Do Laundry (-5 energy, -5 pressure)",
+        action: function () {
+          updateEnergy(-5);
+          updatePressure(-5);
+        },
+        nextScene: "Ending"
+      },
+      
+      {
+        text: "Do your chores (-5 energy, -10 pressure)",
+        action: function () {
+          updateEnergy(-5);
+          updatePressure(-10);
+        },
+        nextScene: "Ending"
+      },
+      {
+        text: "Clean Room (-5 energy, -5 pressure)",
+        action: function () {
+          updateEnergy(-5);
+          updatePressure(-5);
+        },
+        nextScene: "Ending"
+      }
+      
+    ]
+  },
+   Ending: {
+    title: "Ending",
+    image: "images (2).jpg",
+    text: "You have reached the end of the game. You can choose to continue exploring or watch TV.",
+    choices: [
+      {
+        text: "Watch tv laying down (+5 energy, +5 pressure)",
+        action: function () {
+          updateEnergy(5);
+          updatePressure(5);
+        },
+        nextScene: "outside"
+      },
+      {
+        text: "Talk to your family about your day (-4 energy, -2 pressure)",
+        action: function () {
+          updateEnergy(-4);
+          updatePressure(-2);
+        },
+        nextScene: "outside"
+      },
+  
     ]
   },
 };
