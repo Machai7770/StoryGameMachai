@@ -243,35 +243,10 @@ const scenes = {
     text: "You are in the task area where you can complete various tasks.",
     choices: [
       {
-        text: "Complete Homework (-5 energy, -5 pressure)",
+        text: "Complete Homework, Laundry, Chores, Clean Room (-20 energy, -20 pressure)",
         action: function () {
-          updateEnergy(-5);
-          updatePressure(-5);
-        },
-        nextScene: "Ending"
-      },
-        {
-        text: "Do Laundry (-5 energy, -5 pressure)",
-        action: function () {
-          updateEnergy(-5);
-          updatePressure(-5);
-        },
-        nextScene: "Ending"
-      },
-      
-      {
-        text: "Do your chores (-5 energy, -10 pressure)",
-        action: function () {
-          updateEnergy(-5);
-          updatePressure(-10);
-        },
-        nextScene: "Ending"
-      },
-      {
-        text: "Clean Room (-5 energy, -5 pressure)",
-        action: function () {
-          updateEnergy(-5);
-          updatePressure(-5);
+          updateEnergy(-20);
+          updatePressure(-20);
         },
         nextScene: "Ending"
       }
@@ -279,26 +254,11 @@ const scenes = {
     ]
   },
    Ending: {
-    title: "Ending",
-    image: "images (2).jpg",
-    text: "You have reached the end of the game. You can choose to continue exploring or watch TV.",
+    title: "You Win",
+    image: "WIN.png",
+    text: "You have successfully completed all your tasks with enough Energy and Pressure and won the game!",
     choices: [
-      {
-        text: "Watch tv laying down (+5 energy, +5 pressure)",
-        action: function () {
-          updateEnergy(5);
-          updatePressure(5);
-        },
-        nextScene: "outside"
-      },
-      {
-        text: "Talk to your family about your day (-4 energy, -2 pressure)",
-        action: function () {
-          updateEnergy(-4);
-          updatePressure(-2);
-        },
-        nextScene: "outside"
-      },
+     
   
     ]
   },
