@@ -1,14 +1,39 @@
-<!-- Add your index page here -->
+<!DOCTYPE html>
+
  <head>
 <title>Mental health</title>
 <link rel="stylesheet" href="style.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
 
  </head>
- <!-- <body style="background-color: rgb(45, 222, 45);"></style>> -->
+ <body>
+ <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+<nav class="navbar sm:navbar-expand bg-1 fg-2">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">TASK</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" tabindex="-1" id="navbarNavAltMarkup" aria-labelledby="navbarNavAltMarkupLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarNavAltMarkupLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body">
+        <div class="nav nav-pills navbar-nav">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About the Creator</a>
+          <a class="nav-link" href="game.html">Play the Game</a>
+        </div>
+      </div>
+    </dialog>
+  </div>
+</nav>
 <form>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
 
 <h1 class="heading" style="text-align: center;">Welcome to TASK</h1>
-<p style="text-align: center;" "border: 1px solid black; padding: 10px; margin: 10px;">In this game you will be able to explore different scenarios and endings that are <strong>determined by the decisions you make.</strong> In the game you are given an <strong>energy bar, and a pressure bar</strong>. Your goal essentially is to complete all your task before the end of the day while balancing your energy and pressure bar.</p>
+<p style="text-align: center;" padding: 10px; margin: 10px;>In this game you will be able to explore different scenarios and endings that are <strong>determined by the decisions you make.</strong> In the game you are given an <strong>energy bar, and a pressure bar</strong>. Your goal essentially is to complete all your task before the end of the day while balancing your energy and pressure bar.</p>
 
 <!-- <div style="border: 1px solid black; padding: 10px; margin: 10px; background-color: lightblue;"> -->
 
@@ -18,7 +43,7 @@
   <option value="no">No</option>
 </select>
 
-<h2 style="border: gold double;">Rate the game</h2>
+<h2 style="border-bottom: black; border-bottom-width: 4px; border-bottom-style: dotted;">Rate the game</h2>
 <select name="survey" id="survey">
   <option value="1">1 star</option>
   <option value="2">2 stars</option>
@@ -30,18 +55,9 @@
 <br>
 
 <input type="submit" value="Submit">
-<br>
-<br>
-<a href="about.html">About the creator</a>
-<br>
-<br>
-<a href="game.html">Locations</a>
-<br>
-<br>
-<a href="game.html">Play game</a>
-<h2 style="border-bottom: black; border-bottom-width: 4px; border-bottom-style: dotted;">Sign up</h2>
-<label for="name">Email:</label>
-<input type="text" id="name" placeholder="name@gmail.com">
+<h2 style="border-bottom: black; border-bottom-width: 4px; border-bottom-style: dotted; font-size: 40px;">Sign up</h2>
+<label for="name">Username:</label>
+<input type="text" id="name" placeholder="name###">
 <br>
 <br>
 <label for="lock">Password:</label>
@@ -53,8 +69,8 @@
 <h2 style="font-family: Arial, Helvetica, sans-serif;">Already have an account </h2>
 
 <h2 style="border-bottom: black; border-bottom-width: 1px; border-bottom-style: solid; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size: 40px;">Sign in here</h2>
-<label for="name">Email:</label>
-<input type="text" id="name" placeholder="name@gmail.com">
+<label for="name">Username:</label>
+<input type="text" id="name" placeholder="name###">
 <br>
 <br>
 <label for="lock">Password:</label>

@@ -262,6 +262,13 @@ const scenes = {
   
     ]
   },
+  Ending2: {
+    title: "You Lose",
+    image: "LOSE.jpg",
+    text: "You have lost because you failed to maintain enough Energy and Pressure.",
+    choices: [
+    ]
+  }
 };
 
 // --------------------------------------------------
